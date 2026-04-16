@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "alshedivat/al-folio",
+    "data-repo": "wei041025/new-world",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
